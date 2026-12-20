@@ -1,0 +1,12 @@
+[package]
+name = "esp-network-frontend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.38.1"
+env_logger = { version = "0.11.13", features = ["auto-color", "humantime"] }
+serialport = "4.10.1"
+esp-networking = { git = "https://github.com/Helios-Rocket/esp-networking.git", features = ["strum"] }
+postcard = { version = "1.2.0", default-features = false, features = ["heapless-v0_9"] }
+strum = { version = "0.28.0", features = ["derive"] }
